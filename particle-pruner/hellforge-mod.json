@@ -3,7 +3,7 @@
   "id": "local.particle-pruner",
   "name": "Particle Pruner",
   "icon": "icon.png",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Cleans up distracting muzzle effects on some weapons, so there is less visual noise when you fire.\n\n• Removes/reduces some muzzle smoke effects that fully obscure the target while firing.\n• Tones down muzzle flash on various weapons, especially energy weapons.\n• Small 4x and 10x scope adjustments to fix long-term Helldivers scope alignment bug.\n• Future plans to reduce brightness and severity of strobing/flashing lights on enemies.\n• Intended as a fairly low-impact effect reducer, only removing the most egregious offenders.\n• Notes:\n  – Purely optional mod; if you have a preferred effect-reducing mod, use that instead!\n  – Conflicts with other particle/effect modifying mods are likely when they affect the same weapons.\n  – Conflicts with mods that add weapons, especially those based on existing weapons, are possible.",
   "url": "https://github.com/Telair-JC/particle-pruner",
   "gameplay": true,

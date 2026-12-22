@@ -1,4 +1,4 @@
-Particle Pruner 0.9.0 beta (HellForge shared gameplay mod)
+Particle Pruner 0.9.1 beta (HellForge shared gameplay mod)
 Part of the Helldivers Hotfixer Modpack (https://github.com/Telair-JC/helldivers-hotfixer). Optional, but recommended in both experiences.
 In: Complete Experience and Vanilla+ Experience.
 
@@ -14,7 +14,7 @@ WHAT IT DOES
   - Conflicts with other particle/effect modifying mods are likely when they affect the same weapons.
   - Conflicts with mods that add weapons, especially those based on existing weapons, are possible.
 
-WHAT'S IN 0.9.0
+WHAT'S IN 0.9.1
   Laser weapon effects, tuned in game one piece at a time:
   Beam Glow M10: Laser Cannon beam file (shared by the Scythe, Dagger and Laser Cannon): beam width cut to a third, second glow at
   66% / 50%, dynamic light at 5 / 0.9, lens flare muted, first barrel glow (the firing flash) at 10%.
@@ -28,7 +28,7 @@ WHAT'S IN 0.9.0
   faint lens outline. Texture files a77fe193c439c83f (10X) and 12ca15252610a40a (4X), also in bundle 9ba626afa44a3aa3.
 
 INSTALL
-  1. Put particle-pruner-0.9.0.zip in <HellForge>\mods (keep it as the zip).
+  1. Put particle-pruner-0.9.1.zip in <HellForge>\mods (keep it as the zip).
   2. Switch it on on the Mods page.
   3. Play. Changes apply to the next session.
 
