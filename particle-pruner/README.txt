@@ -1,4 +1,4 @@
-Particle Pruner 0.9.1 beta (HellForge shared gameplay mod)
+Particle Pruner 0.9.5 beta (HellForge shared gameplay mod)
 Part of the Helldivers Hotfixer Modpack (https://github.com/Telair-JC/helldivers-hotfixer). Optional, but recommended in both experiences.
 In: Complete Experience and Vanilla+ Experience.
 
@@ -14,13 +14,16 @@ WHAT IT DOES
   - Conflicts with other particle/effect modifying mods are likely when they affect the same weapons.
   - Conflicts with mods that add weapons, especially those based on existing weapons, are possible.
 
-WHAT'S IN 0.9.1
+WHAT'S IN 0.9.5
   Laser weapon effects, tuned in game one piece at a time:
   Beam Glow M10: Laser Cannon beam file (shared by the Scythe, Dagger and Laser Cannon): beam width cut to a third, second glow at
   66% / 50%, dynamic light at 5 / 0.9, lens flare muted, first barrel glow (the firing flash) at 10%.
   Talon Glow T1: the LAS-58 Talon's bloom effect emptied.
+  Shear Heat Glow Off: the LAS-22 Shear's bright glow while it is hot is muted, with the light that comes with it. Its sparks and heat
+  haze stay. The two files are the Shear's alone, so they do nothing without a mod that adds it (the Helldrivers Warbond).
   Sickle + DES Puff Off: muzzle puff muted in the Sickle and Double-Edge Sickle flash files.
-  Particle bundle 9ba626afa44a3aa3, files 1ebe3ca8, 698b1c70, dbaf8323, 66dca803, a15a658b, 5bbff828.
+  Particle bundle 9ba626afa44a3aa3, files 1ebe3ca8, 698b1c70, dbaf8323, 66dca803, a15a658b, 5bbff828,
+  60c5c566, f4d03f31.
 
   Bugfix:
   Scope Reticle Fix: the game draws the 4X Combat and 10X Sniper scope reticles about 6 pixels too high. The 10X Sniper reticle moves
@@ -28,7 +31,7 @@ WHAT'S IN 0.9.1
   faint lens outline. Texture files a77fe193c439c83f (10X) and 12ca15252610a40a (4X), also in bundle 9ba626afa44a3aa3.
 
 INSTALL
-  1. Put particle-pruner-0.9.1.zip in <HellForge>\mods (keep it as the zip).
+  1. Put particle-pruner-0.9.5.zip in <HellForge>\mods (keep it as the zip).
   2. Switch it on on the Mods page.
   3. Play. Changes apply to the next session.
 

@@ -4,7 +4,7 @@ Cleans up distracting muzzle effects on some weapons, so there is less visual no
 
 Part of the **Helldivers Hotfixer Modpack**, a set of HellForge mods for Helldivers 2 ([github.com/Telair-JC/helldivers-hotfixer](https://github.com/Telair-JC/helldivers-hotfixer)). Optional, but recommended in both experiences. Included in: Complete Experience and Vanilla+ Experience.
 
-**Version 0.9.1 (beta).** Patch notes: [Complete](https://telair-jc.github.io/helldivers-hotfixer/complete.html), [Vanilla+](https://telair-jc.github.io/helldivers-hotfixer/vanilla-plus.html). Per-mod changes: [CHANGELOG.md](CHANGELOG.md).
+**Version 0.9.5 (beta).** Patch notes: [Complete](https://telair-jc.github.io/helldivers-hotfixer/complete.html), [Vanilla+](https://telair-jc.github.io/helldivers-hotfixer/vanilla-plus.html). Per-mod changes: [CHANGELOG.md](CHANGELOG.md).
 
 ## What it does
 
@@ -17,7 +17,7 @@ Part of the **Helldivers Hotfixer Modpack**, a set of HellForge mods for Helldiv
 - Conflicts with other particle/effect modifying mods are likely when they affect the same weapons.
 - Conflicts with mods that add weapons, especially those based on existing weapons, are possible.
 
-## What's in 0.9.1
+## What's in 0.9.5
 
 Laser weapon effects, tuned in game one piece at a time, and one bugfix:
 
@@ -25,14 +25,15 @@ Laser weapon effects, tuned in game one piece at a time, and one bugfix:
 |---|---|
 | Beam Glow M10 | Laser Cannon beam file (shared by the Scythe, Dagger and Laser Cannon): beam width cut to a third, second glow at 66% / 50%, dynamic light at 5 / 0.9, lens flare muted, first barrel glow (the firing flash) at 10%. |
 | Talon Glow T1 | the LAS-58 Talon's bloom effect emptied. |
+| Shear Heat Glow Off | the LAS-22 Shear's bright glow while it is hot is muted, with the light that comes with it. Its sparks and heat haze stay. The two files are the Shear's alone, so they do nothing without a mod that adds it (the Helldrivers Warbond). |
 | Sickle + DES Puff Off | muzzle puff muted in the Sickle and Double-Edge Sickle flash files. |
 | Scope Reticle Fix (bugfix) | the game draws the 4X Combat and 10X Sniper scope reticles about 6 pixels too high. The 10X reticle moves down 6 pixels and its range readout becomes a small skull icon; the 4X reticle moves down 7 pixels and the scope gets a faint lens outline. |
 
-Particle bundle 9ba626afa44a3aa3, files 1ebe3ca8, 698b1c70, dbaf8323, 66dca803, a15a658b, 5bbff828. Scope textures a77fe193c439c83f (10X) and 12ca15252610a40a (4X), also in that bundle.
+Particle bundle 9ba626afa44a3aa3, files 1ebe3ca8, 698b1c70, dbaf8323, 66dca803, a15a658b, 5bbff828, 60c5c566, f4d03f31. Scope textures a77fe193c439c83f (10X) and 12ca15252610a40a (4X), also in that bundle.
 
 ## Install
 
-1. Put `particle-pruner-0.9.1.zip` in `<HellForge>\mods` (keep it as the zip).
+1. Put `particle-pruner-0.9.5.zip` in `<HellForge>\mods` (keep it as the zip).
 2. Switch it on on the Mods page.
 3. Play. Changes apply to the next session.
 
@@ -74,6 +75,6 @@ The patch files hold Arrowhead's own game bytes, so do not upload this folder or
 
 1. Put the unpacked `particle-pruner` folder (with its `data` folder) in `<HellForge>\mods` and leave it switched off. Remove any zip copy of the same mod: two copies of one id load neither.
 2. Run `HellForge.Cli package-mod --mod mods\particle-pruner` from the HellForge folder, or use **Prepare for sharing** in the mod's ⋮ menu, or run `prepare-for-sharing.bat`. Run it from inside `mods`: from outside (with `--out`) the recipe names only Steam's build, while from inside it also names HellForge's pinned game copy, so players need no Steam download. `prepare-for-sharing.bat check` only reports which bytes are the game's.
-3. Upload `<HellForge>\exports\particle-pruner-0.9.1.zip` to the Release.
+3. Upload `<HellForge>\exports\particle-pruner-0.9.5.zip` to the Release.
 
 Prepare for sharing refuses to write a zip if the recipe would not rebuild the files exactly.

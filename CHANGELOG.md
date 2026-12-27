@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.5 (beta)
+
+- Shear Heat Glow Off: the bright glow of the LAS-22 Shear (Helldrivers Warbond mod) while it is hot is muted, with the light that comes with it. Its sparks and heat haze stay.
+- The mod now rebuilds entirely from HellForge's own copy of the game; the scope reticle fix no longer needs a piece of an older Steam build
+
 ## 0.9.1 (beta)
 
 - No changes, revision changed to keep parity with modpack
