@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.6 (beta)
+
+- No changes to any effect
+- Newer HellForge versions now warn on the Mods page when Particle Pruner sits below the Laser Bushwhacker, and offer to move it
+
 ## 0.9.5 (beta)
 
 - Shear Heat Glow Off: the bright glow of the LAS-22 Shear (Helldrivers Warbond mod) while it is hot is muted, with the light that comes with it. Its sparks and heat haze stay.
