@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.7 (beta)
+
+- No changes, revision changed to keep parity with modpack
+
 ## 0.9.6 (beta)
 
 - No changes to any effect
